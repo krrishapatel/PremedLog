@@ -1,5 +1,7 @@
 # PremedLog
 
+**Log pre-med hours in 10 seconds.**
+
 An iPhone app for pre-med students. You log clinical, shadowing, volunteering and research hours in about 10 seconds and jot down a short reflection each time. When application season comes, the app turns those notes into the 15 AMCAS Work & Activities entries: 700 characters each, plus 1,325 for up to 3 "most meaningful" experiences.
 
 SwiftUI + SwiftData + StoreKit 2 + WidgetKit. iOS 17+, iPhone only, Swift 5 language mode.
