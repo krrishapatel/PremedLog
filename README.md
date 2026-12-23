@@ -5,9 +5,9 @@ An iPhone app for pre-med students. You log clinical, shadowing, volunteering an
 SwiftUI + SwiftData + StoreKit 2 + WidgetKit. iOS 17+, iPhone only, Swift 5 language mode.
 
 <p>
-  <img src="screenshots/01-dashboard.png" width="240" alt="Dashboard with total hours and goals">
-  <img src="screenshots/08-quick-log.png" width="240" alt="Logging two hours of shadowing">
-  <img src="screenshots/03-amcas-builder.png" width="240" alt="AMCAS Work and Activities builder">
+  <img src="screenshots/01-dashboard.png" width="31%" alt="Dashboard with total hours and goals">
+  <img src="screenshots/08-quick-log.png" width="31%" alt="Logging two hours of shadowing">
+  <img src="screenshots/03-amcas-builder.png" width="31%" alt="AMCAS Work and Activities builder">
 </p>
 
 ## Open and run
